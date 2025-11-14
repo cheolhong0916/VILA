@@ -1,0 +1,6 @@
+{"time":"2025-11-07T10:34:48.574802937Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T10:34:50.656313619Z","level":"INFO","msg":"stream: created new stream","id":"m84vowow"}
+{"time":"2025-11-07T10:34:50.657044827Z","level":"INFO","msg":"stream: started","id":"m84vowow"}
+{"time":"2025-11-07T10:34:50.660739952Z","level":"INFO","msg":"handler: started","stream_id":"m84vowow"}
+{"time":"2025-11-07T10:34:50.66107719Z","level":"INFO","msg":"writer: started","stream_id":"m84vowow"}
+{"time":"2025-11-07T10:34:50.66135159Z","level":"INFO","msg":"sender: started","stream_id":"m84vowow"}

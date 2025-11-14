@@ -1,0 +1,11 @@
+{"time":"2025-11-08T12:19:21.428483114Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-08T12:19:21.900674581Z","level":"INFO","msg":"stream: created new stream","id":"ipto5soz"}
+{"time":"2025-11-08T12:19:21.900917448Z","level":"INFO","msg":"handler: started","stream_id":"ipto5soz"}
+{"time":"2025-11-08T12:19:21.901180367Z","level":"INFO","msg":"stream: started","id":"ipto5soz"}
+{"time":"2025-11-08T12:19:21.90124658Z","level":"INFO","msg":"writer: started","stream_id":"ipto5soz"}
+{"time":"2025-11-08T12:19:21.901269005Z","level":"INFO","msg":"sender: started","stream_id":"ipto5soz"}
+{"time":"2025-11-08T14:43:29.316722514Z","level":"INFO","msg":"stream: closing","id":"ipto5soz"}
+{"time":"2025-11-08T14:43:30.719250034Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-08T14:43:31.037229688Z","level":"INFO","msg":"handler: closed","stream_id":"ipto5soz"}
+{"time":"2025-11-08T14:43:31.037411296Z","level":"INFO","msg":"sender: closed","stream_id":"ipto5soz"}
+{"time":"2025-11-08T14:43:31.037427389Z","level":"INFO","msg":"stream: closed","id":"ipto5soz"}

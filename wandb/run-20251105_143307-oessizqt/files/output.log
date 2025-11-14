@@ -1,0 +1,358 @@
+  0%|                                                                                                                                                                                                                                                                                                | 0/313 [00:00<?, ?it/s]/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py:744: UserWarning: c10d::broadcast_: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at ../torch/csrc/autograd/autograd_not_implemented_fallback.cpp:63.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+[2025-11-05 14:34:02,761] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+                                                                                                                                                                                                                                                                                                                             
+{'loss': 2.1662, 'grad_norm': 33.19094925578586, 'learning_rate': 2.0000000000000003e-06, 'epoch': 0.0}
+[2025-11-05 14:34:25,751] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 2.1399, 'grad_norm': 32.56490905761678, 'learning_rate': 4.000000000000001e-06, 'epoch': 0.01}
+[2025-11-05 14:34:50,887] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 2.1082, 'grad_norm': 32.60210951085204, 'learning_rate': 6e-06, 'epoch': 0.01}
+{'loss': 1.6487, 'grad_norm': 23.902028482713327, 'learning_rate': 8.000000000000001e-06, 'epoch': 0.01}
+{'loss': 1.1828, 'grad_norm': 19.89141423018457, 'learning_rate': 1e-05, 'epoch': 0.02}
+{'loss': 0.7253, 'grad_norm': 43.47042403915075, 'learning_rate': 1.2e-05, 'epoch': 0.02}
+{'loss': 0.5425, 'grad_norm': 25.252857004614924, 'learning_rate': 1.4e-05, 'epoch': 0.02}
+{'loss': 0.5175, 'grad_norm': 8.00415105049534, 'learning_rate': 1.6000000000000003e-05, 'epoch': 0.03}
+{'loss': 0.4832, 'grad_norm': 22.91587070117181, 'learning_rate': 1.8e-05, 'epoch': 0.03}
+{'loss': 0.4739, 'grad_norm': 3.8426879047389266, 'learning_rate': 2e-05, 'epoch': 0.03}
+{'loss': 0.4763, 'grad_norm': 8.497054046937908, 'learning_rate': 1.9999462497359468e-05, 'epoch': 0.04}
+{'loss': 0.405, 'grad_norm': 2.8626674835040955, 'learning_rate': 1.999785004721968e-05, 'epoch': 0.04}
+{'loss': 0.4352, 'grad_norm': 3.086412069332636, 'learning_rate': 1.999516282291988e-05, 'epoch': 0.04}
+{'loss': 0.4139, 'grad_norm': 2.5831966909179136, 'learning_rate': 1.9991401113338103e-05, 'epoch': 0.04}
+{'loss': 0.4203, 'grad_norm': 2.7023718241276145, 'learning_rate': 1.9986565322860117e-05, 'epoch': 0.05}
+{'loss': 0.3638, 'grad_norm': 2.206703722641063, 'learning_rate': 1.9980655971335944e-05, 'epoch': 0.05}
+{'loss': 0.4148, 'grad_norm': 2.3642920902881777, 'learning_rate': 1.9973673694024002e-05, 'epoch': 0.05}
+{'loss': 0.3752, 'grad_norm': 2.1612575967621686, 'learning_rate': 1.996561924152278e-05, 'epoch': 0.06}
+{'loss': 0.349, 'grad_norm': 1.8046142992958683, 'learning_rate': 1.995649347969019e-05, 'epoch': 0.06}
+{'loss': 0.3706, 'grad_norm': 1.836280130982198, 'learning_rate': 1.9946297389550433e-05, 'epoch': 0.06}
+{'loss': 0.3355, 'grad_norm': 1.8867412658501124, 'learning_rate': 1.993503206718859e-05, 'epoch': 0.07}
+{'loss': 0.3508, 'grad_norm': 2.1225042892798944, 'learning_rate': 1.992269872363277e-05, 'epoch': 0.07}
+{'loss': 0.3639, 'grad_norm': 1.6476703572774087, 'learning_rate': 1.9909298684723905e-05, 'epoch': 0.07}
+{'loss': 0.3314, 'grad_norm': 1.5869143933100747, 'learning_rate': 1.9894833390973266e-05, 'epoch': 0.08}
+{'loss': 0.336, 'grad_norm': 1.6151855367738999, 'learning_rate': 1.987930439740757e-05, 'epoch': 0.08}
+{'loss': 0.3415, 'grad_norm': 1.7573477662059487, 'learning_rate': 1.986271337340182e-05, 'epoch': 0.08}
+{'loss': 0.3394, 'grad_norm': 1.6649516550087282, 'learning_rate': 1.984506210249986e-05, 'epoch': 0.09}
+{'loss': 0.3126, 'grad_norm': 1.8771375211164778, 'learning_rate': 1.982635248222264e-05, 'epoch': 0.09}
+{'loss': 0.3257, 'grad_norm': 1.9363088401105655, 'learning_rate': 1.9806586523864212e-05, 'epoch': 0.09}
+{'loss': 0.3173, 'grad_norm': 1.3164230411192963, 'learning_rate': 1.978576635227554e-05, 'epoch': 0.1}
+{'loss': 0.3053, 'grad_norm': 1.3058695192466239, 'learning_rate': 1.976389420563607e-05, 'epoch': 0.1}
+{'loss': 0.3306, 'grad_norm': 1.4920994504783975, 'learning_rate': 1.9740972435213114e-05, 'epoch': 0.1}
+{'loss': 0.284, 'grad_norm': 1.5185412557537763, 'learning_rate': 1.9717003505109097e-05, 'epoch': 0.11}
+{'loss': 0.3124, 'grad_norm': 1.5563037089971699, 'learning_rate': 1.9691989991996663e-05, 'epoch': 0.11}
+{'loss': 0.304, 'grad_norm': 1.3506180604497644, 'learning_rate': 1.966593458484168e-05, 'epoch': 0.11}
+{'loss': 0.3139, 'grad_norm': 1.5440684757334078, 'learning_rate': 1.9638840084614182e-05, 'epoch': 0.12}
+{'loss': 0.2904, 'grad_norm': 1.2895829972882757, 'learning_rate': 1.9610709403987248e-05, 'epoch': 0.12}
+{'loss': 0.2963, 'grad_norm': 1.5809325749770713, 'learning_rate': 1.95815455670239e-05, 'epoch': 0.12}
+{'loss': 0.2909, 'grad_norm': 1.4521752457157833, 'learning_rate': 1.955135170885202e-05, 'epoch': 0.12}
+{'loss': 0.2534, 'grad_norm': 1.4270943940830358, 'learning_rate': 1.95201310753273e-05, 'epoch': 0.13}
+{'loss': 0.2844, 'grad_norm': 1.3664952443527612, 'learning_rate': 1.9487887022684336e-05, 'epoch': 0.13}
+{'loss': 0.3051, 'grad_norm': 1.8346654044653345, 'learning_rate': 1.9454623017175814e-05, 'epoch': 0.13}
+{'loss': 0.2712, 'grad_norm': 1.5882710446859087, 'learning_rate': 1.9420342634699893e-05, 'epoch': 0.14}
+{'loss': 0.2916, 'grad_norm': 1.4243130804731896, 'learning_rate': 1.9385049560415794e-05, 'epoch': 0.14}
+[2025-11-05 14:47:20,236] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.2904, 'grad_norm': 1.5722190175275452, 'learning_rate': 1.9348747588347637e-05, 'epoch': 0.14}
+{'loss': 0.2883, 'grad_norm': 1.5734872066308139, 'learning_rate': 1.9311440620976597e-05, 'epoch': 0.15}
+{'loss': 0.3045, 'grad_norm': 1.5890604857227515, 'learning_rate': 1.9273132668821363e-05, 'epoch': 0.15}
+{'loss': 0.2738, 'grad_norm': 1.4710236126168623, 'learning_rate': 1.9233827850007028e-05, 'epoch': 0.15}
+{'loss': 0.2672, 'grad_norm': 1.6757939125214494, 'learning_rate': 1.9193530389822364e-05, 'epoch': 0.16}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.2328, 'grad_norm': 1.2472293271109063, 'learning_rate': 1.915224462026563e-05, 'epoch': 0.16}
+{'loss': 0.285, 'grad_norm': 1.6234332008940215, 'learning_rate': 1.9109974979578852e-05, 'epoch': 0.16}
+{'loss': 0.2516, 'grad_norm': 1.2140022751930557, 'learning_rate': 1.9066726011770725e-05, 'epoch': 0.17}
+{'loss': 0.2519, 'grad_norm': 1.5925939835375102, 'learning_rate': 1.9022502366128136e-05, 'epoch': 0.17}
+{'loss': 0.2544, 'grad_norm': 1.548566012383936, 'learning_rate': 1.897730879671634e-05, 'epoch': 0.17}
+{'loss': 0.2342, 'grad_norm': 1.296912660267105, 'learning_rate': 1.8931150161867917e-05, 'epoch': 0.18}
+{'loss': 0.2666, 'grad_norm': 1.5535193177411344, 'learning_rate': 1.8884031423660492e-05, 'epoch': 0.18}
+{'loss': 0.2536, 'grad_norm': 1.6805175129872036, 'learning_rate': 1.8835957647383304e-05, 'epoch': 0.18}
+{'loss': 0.2633, 'grad_norm': 1.4756998984223673, 'learning_rate': 1.878693400099269e-05, 'epoch': 0.19}
+{'loss': 0.2265, 'grad_norm': 1.387924227566135, 'learning_rate': 1.8736965754556527e-05, 'epoch': 0.19}
+{'loss': 0.2246, 'grad_norm': 1.4972543347203706, 'learning_rate': 1.86860582796877e-05, 'epoch': 0.19}
+{'loss': 0.2293, 'grad_norm': 1.5610032672796434, 'learning_rate': 1.8634217048966638e-05, 'epoch': 0.19}
+{'loss': 0.2476, 'grad_norm': 1.6516182598216496, 'learning_rate': 1.858144763535302e-05, 'epoch': 0.2}
+{'loss': 0.2017, 'grad_norm': 1.1028722128694257, 'learning_rate': 1.852775571158668e-05, 'epoch': 0.2}
+{'loss': 0.2483, 'grad_norm': 1.5154539839683774, 'learning_rate': 1.8473147049577777e-05, 'epoch': 0.2}
+{'loss': 0.2295, 'grad_norm': 1.6572747494703286, 'learning_rate': 1.8417627519786317e-05, 'epoch': 0.21}
+{'loss': 0.226, 'grad_norm': 1.4285920902323719, 'learning_rate': 1.836120309059107e-05, 'epoch': 0.21}
+{'loss': 0.2312, 'grad_norm': 1.368793925702085, 'learning_rate': 1.8303879827647977e-05, 'epoch': 0.21}
+{'loss': 0.2319, 'grad_norm': 1.4131996918425618, 'learning_rate': 1.8245663893238075e-05, 'epoch': 0.22}
+{'loss': 0.2198, 'grad_norm': 1.4754834373080536, 'learning_rate': 1.8186561545605055e-05, 'epoch': 0.22}
+{'loss': 0.2401, 'grad_norm': 1.6050919670973445, 'learning_rate': 1.8126579138282502e-05, 'epoch': 0.22}
+{'loss': 0.2184, 'grad_norm': 1.4470725595144027, 'learning_rate': 1.8065723119410885e-05, 'epoch': 0.23}
+{'loss': 0.2355, 'grad_norm': 1.3655003609156098, 'learning_rate': 1.8004000031044363e-05, 'epoch': 0.23}
+{'loss': 0.2306, 'grad_norm': 1.5980265330798307, 'learning_rate': 1.7941416508447537e-05, 'epoch': 0.23}
+{'loss': 0.2088, 'grad_norm': 1.3720696492553686, 'learning_rate': 1.7877979279382135e-05, 'epoch': 0.24}
+{'loss': 0.1921, 'grad_norm': 1.1429670470754663, 'learning_rate': 1.781369516338378e-05, 'epoch': 0.24}
+{'loss': 0.2308, 'grad_norm': 1.4417612277804868, 'learning_rate': 1.77485710710289e-05, 'epoch': 0.24}
+{'loss': 0.2287, 'grad_norm': 1.2802047655591204, 'learning_rate': 1.7682614003191807e-05, 'epoch': 0.25}
+{'loss': 0.2313, 'grad_norm': 1.6617128019542282, 'learning_rate': 1.761583105029213e-05, 'epoch': 0.25}
+{'loss': 0.2028, 'grad_norm': 1.396490155241391, 'learning_rate': 1.7548229391532572e-05, 'epoch': 0.25}
+{'loss': 0.218, 'grad_norm': 1.3633191631404797, 'learning_rate': 1.747981629412715e-05, 'epoch': 0.26}
+{'loss': 0.2091, 'grad_norm': 1.3033725312016262, 'learning_rate': 1.741059911251997e-05, 'epoch': 0.26}
+{'loss': 0.1989, 'grad_norm': 1.2212870940451581, 'learning_rate': 1.7340585287594605e-05, 'epoch': 0.26}
+{'loss': 0.1999, 'grad_norm': 1.255235053964785, 'learning_rate': 1.7269782345874204e-05, 'epoch': 0.27}
+{'loss': 0.2068, 'grad_norm': 1.3615731418930488, 'learning_rate': 1.7198197898712402e-05, 'epoch': 0.27}
+{'loss': 0.2003, 'grad_norm': 1.275682619304893, 'learning_rate': 1.7125839641475074e-05, 'epoch': 0.27}
+{'loss': 0.209, 'grad_norm': 1.5758415912877846, 'learning_rate': 1.7052715352713076e-05, 'epoch': 0.27}
+{'loss': 0.2382, 'grad_norm': 1.4674149416243074, 'learning_rate': 1.6978832893326074e-05, 'epoch': 0.28}
+{'loss': 0.1953, 'grad_norm': 1.3787416238082968, 'learning_rate': 1.690420020571747e-05, 'epoch': 0.28}
+{'loss': 0.2081, 'grad_norm': 1.2243463424707717, 'learning_rate': 1.6828825312940594e-05, 'epoch': 0.28}
+{'loss': 0.2177, 'grad_norm': 1.3696386126228164, 'learning_rate': 1.675271631783623e-05, 'epoch': 0.29}
+{'loss': 0.1938, 'grad_norm': 1.2332946843906945, 'learning_rate': 1.667588140216154e-05, 'epoch': 0.29}
+{'loss': 0.1909, 'grad_norm': 1.156855900146939, 'learning_rate': 1.6598328825710536e-05, 'epoch': 0.29}
+{'loss': 0.2138, 'grad_norm': 1.390448773510278, 'learning_rate': 1.6520066925426146e-05, 'epoch': 0.3}
+{'loss': 0.2132, 'grad_norm': 1.2721053031642795, 'learning_rate': 1.644110411450398e-05, 'epoch': 0.3}
+{'loss': 0.2182, 'grad_norm': 1.425619094718672, 'learning_rate': 1.6361448881487913e-05, 'epoch': 0.3}
+{'loss': 0.219, 'grad_norm': 1.3774687349232275, 'learning_rate': 1.628110978935756e-05, 'epoch': 0.31}
+{'loss': 0.2223, 'grad_norm': 1.2020308649256202, 'learning_rate': 1.6200095474607753e-05, 'epoch': 0.31}
+{'loss': 0.2066, 'grad_norm': 1.2786535821549976, 'learning_rate': 1.6118414646320115e-05, 'epoch': 0.31}
+{'loss': 0.1953, 'grad_norm': 1.2646551203921663, 'learning_rate': 1.6036076085226813e-05, 'epoch': 0.32}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.2025, 'grad_norm': 1.0950120021103222, 'learning_rate': 1.595308864276666e-05, 'epoch': 0.32}
+saving llm to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-100/llm
+saving vision_tower to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-100/vision_tower
+saving mm_projector to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-100/mm_projector
+  warnings.warn(
+/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py:744: UserWarning: c10d::broadcast_: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at ../torch/csrc/autograd/autograd_not_implemented_fallback.cpp:63.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+                                                                                                                                                                                                                                                                                                                             
+{'loss': 0.1783, 'grad_norm': 1.0276870642320184, 'learning_rate': 1.586946124013354e-05, 'epoch': 0.32}
+{'loss': 0.21, 'grad_norm': 1.47126515922931, 'learning_rate': 1.578520286731741e-05, 'epoch': 0.33}
+{'loss': 0.1934, 'grad_norm': 1.0707486305802294, 'learning_rate': 1.570032258213783e-05, 'epoch': 0.33}
+{'loss': 0.1673, 'grad_norm': 1.0675311768559215, 'learning_rate': 1.561482950927029e-05, 'epoch': 0.33}
+{'loss': 0.1991, 'grad_norm': 1.2762699511410402, 'learning_rate': 1.5528732839265272e-05, 'epoch': 0.34}
+{'loss': 0.1621, 'grad_norm': 0.9901310792512722, 'learning_rate': 1.5442041827560274e-05, 'epoch': 0.34}
+{'loss': 0.1925, 'grad_norm': 1.2714088301670767, 'learning_rate': 1.5354765793484834e-05, 'epoch': 0.34}
+{'loss': 0.2161, 'grad_norm': 1.406030532461275, 'learning_rate': 1.52669141192587e-05, 'epoch': 0.35}
+{'loss': 0.1832, 'grad_norm': 1.1946354792504734, 'learning_rate': 1.5178496248983254e-05, 'epoch': 0.35}
+{'loss': 0.1964, 'grad_norm': 1.085295440910181, 'learning_rate': 1.5089521687626243e-05, 'epoch': 0.35}
+{'loss': 0.1703, 'grad_norm': 1.1019503744372952, 'learning_rate': 1.5000000000000002e-05, 'epoch': 0.35}
+{'loss': 0.1955, 'grad_norm': 1.1691519299866728, 'learning_rate': 1.4909940809733223e-05, 'epoch': 0.36}
+{'loss': 0.1812, 'grad_norm': 1.268396436836607, 'learning_rate': 1.4819353798236427e-05, 'epoch': 0.36}
+{'loss': 0.1915, 'grad_norm': 1.285008677870846, 'learning_rate': 1.4728248703661183e-05, 'epoch': 0.36}
+{'loss': 0.1797, 'grad_norm': 1.2445089635305162, 'learning_rate': 1.4636635319853274e-05, 'epoch': 0.37}
+{'loss': 0.16, 'grad_norm': 0.9880979605298627, 'learning_rate': 1.4544523495299843e-05, 'epoch': 0.37}
+{'loss': 0.1833, 'grad_norm': 1.3599135790813304, 'learning_rate': 1.445192313207067e-05, 'epoch': 0.37}
+{'loss': 0.1698, 'grad_norm': 1.1351766013924254, 'learning_rate': 1.4358844184753713e-05, 'epoch': 0.38}
+{'loss': 0.1817, 'grad_norm': 1.411708139266616, 'learning_rate': 1.4265296659384956e-05, 'epoch': 0.38}
+{'loss': 0.1974, 'grad_norm': 1.1957771360510607, 'learning_rate': 1.4171290612372781e-05, 'epoch': 0.38}
+{'loss': 0.1743, 'grad_norm': 1.0569065132035553, 'learning_rate': 1.4076836149416889e-05, 'epoch': 0.39}
+{'loss': 0.1822, 'grad_norm': 1.1551579792582298, 'learning_rate': 1.3981943424421932e-05, 'epoch': 0.39}
+{'loss': 0.1595, 'grad_norm': 1.2103105655452864, 'learning_rate': 1.3886622638405953e-05, 'epoch': 0.39}
+{'loss': 0.1654, 'grad_norm': 1.0983669688082098, 'learning_rate': 1.3790884038403796e-05, 'epoch': 0.4}
+{'loss': 0.1585, 'grad_norm': 1.0903200676076341, 'learning_rate': 1.3694737916365517e-05, 'epoch': 0.4}
+{'loss': 0.1539, 'grad_norm': 1.0571846111275103, 'learning_rate': 1.3598194608050011e-05, 'epoch': 0.4}
+{'loss': 0.1712, 'grad_norm': 1.2154906613121659, 'learning_rate': 1.3501264491913909e-05, 'epoch': 0.41}
+{'loss': 0.1652, 'grad_norm': 1.1144184411081504, 'learning_rate': 1.3403957987995884e-05, 'epoch': 0.41}
+{'loss': 0.1723, 'grad_norm': 1.2718711062840222, 'learning_rate': 1.3306285556796494e-05, 'epoch': 0.41}
+{'loss': 0.1775, 'grad_norm': 1.396535032898003, 'learning_rate': 1.3208257698153677e-05, 'epoch': 0.42}
+[2025-11-05 15:14:10,339] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 0.1689, 'grad_norm': 1.176314124421913, 'learning_rate': 1.3109884950114007e-05, 'epoch': 0.42}
+{'loss': 0.1822, 'grad_norm': 1.0762987696563624, 'learning_rate': 1.3011177887799846e-05, 'epoch': 0.42}
+{'loss': 0.1864, 'grad_norm': 1.095174763849926, 'learning_rate': 1.2912147122272523e-05, 'epoch': 0.42}
+{'loss': 0.1751, 'grad_norm': 1.0644877447099823, 'learning_rate': 1.2812803299391629e-05, 'epoch': 0.43}
+{'loss': 0.183, 'grad_norm': 1.1683683236988638, 'learning_rate': 1.271315709867059e-05, 'epoch': 0.43}
+{'loss': 0.1874, 'grad_norm': 1.1991915066339527, 'learning_rate': 1.2613219232128608e-05, 'epoch': 0.43}
+{'loss': 0.1403, 'grad_norm': 0.8695543546249151, 'learning_rate': 1.2513000443139112e-05, 'epoch': 0.44}
+{'loss': 0.1729, 'grad_norm': 0.9335014271496925, 'learning_rate': 1.2412511505274845e-05, 'epoch': 0.44}
+{'loss': 0.176, 'grad_norm': 1.0692371701475984, 'learning_rate': 1.23117632211497e-05, 'epoch': 0.44}
+{'loss': 0.1695, 'grad_norm': 1.122336903645674, 'learning_rate': 1.221076642125742e-05, 'epoch': 0.45}
+{'loss': 0.1744, 'grad_norm': 1.0481005763373865, 'learning_rate': 1.2109531962807333e-05, 'epoch': 0.45}
+{'loss': 0.1557, 'grad_norm': 0.917300550460182, 'learning_rate': 1.2008070728557186e-05, 'epoch': 0.45}
+{'loss': 0.1864, 'grad_norm': 1.180476833006608, 'learning_rate': 1.1906393625643244e-05, 'epoch': 0.46}
+{'loss': 0.1728, 'grad_norm': 1.208263324668472, 'learning_rate': 1.1804511584407763e-05, 'epoch': 0.46}
+{'loss': 0.1649, 'grad_norm': 1.14134260850508, 'learning_rate': 1.1702435557223988e-05, 'epoch': 0.46}
+{'loss': 0.1595, 'grad_norm': 0.9837659364477126, 'learning_rate': 1.1600176517318742e-05, 'epoch': 0.47}
+{'loss': 0.184, 'grad_norm': 1.1274809772134051, 'learning_rate': 1.1497745457592817e-05, 'epoch': 0.47}
+{'loss': 0.1692, 'grad_norm': 1.007738158675481, 'learning_rate': 1.1395153389439232e-05, 'epoch': 0.47}
+{'loss': 0.1636, 'grad_norm': 0.9719184071271537, 'learning_rate': 1.129241134155949e-05, 'epoch': 0.48}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.166, 'grad_norm': 1.0196705446526249, 'learning_rate': 1.1189530358778005e-05, 'epoch': 0.48}
+{'loss': 0.1502, 'grad_norm': 0.9455423689323619, 'learning_rate': 1.1086521500854746e-05, 'epoch': 0.48}
+{'loss': 0.1676, 'grad_norm': 1.0556588186478437, 'learning_rate': 1.0983395841296349e-05, 'epoch': 0.49}
+{'loss': 0.165, 'grad_norm': 1.0225622364533642, 'learning_rate': 1.0880164466165675e-05, 'epoch': 0.49}
+{'loss': 0.1477, 'grad_norm': 0.9349510521618166, 'learning_rate': 1.0776838472890065e-05, 'epoch': 0.49}
+{'loss': 0.1793, 'grad_norm': 0.9911553786003149, 'learning_rate': 1.0673428969068365e-05, 'epoch': 0.5}
+{'loss': 0.1598, 'grad_norm': 0.923298616836569, 'learning_rate': 1.0569947071276847e-05, 'epoch': 0.5}
+{'loss': 0.1821, 'grad_norm': 1.0172261346928217, 'learning_rate': 1.0466403903874176e-05, 'epoch': 0.5}
+{'loss': 0.1858, 'grad_norm': 1.0379420503442107, 'learning_rate': 1.0362810597805526e-05, 'epoch': 0.5}
+{'loss': 0.1535, 'grad_norm': 0.9266890202461892, 'learning_rate': 1.0259178289406011e-05, 'epoch': 0.51}
+{'loss': 0.1521, 'grad_norm': 0.8437455379687088, 'learning_rate': 1.0155518119203511e-05, 'epoch': 0.51}
+{'loss': 0.1649, 'grad_norm': 1.050763048150601, 'learning_rate': 1.0051841230721065e-05, 'epoch': 0.51}
+{'loss': 0.1457, 'grad_norm': 0.886788209393476, 'learning_rate': 9.948158769278939e-06, 'epoch': 0.52}
+{'loss': 0.157, 'grad_norm': 0.8718789353692993, 'learning_rate': 9.844481880796492e-06, 'epoch': 0.52}
+{'loss': 0.1515, 'grad_norm': 0.9230146296514427, 'learning_rate': 9.740821710593989e-06, 'epoch': 0.52}
+{'loss': 0.15, 'grad_norm': 1.0264868466496058, 'learning_rate': 9.637189402194477e-06, 'epoch': 0.53}
+{'loss': 0.1749, 'grad_norm': 1.1153474192230055, 'learning_rate': 9.533596096125826e-06, 'epoch': 0.53}
+{'loss': 0.148, 'grad_norm': 1.0193187572325428, 'learning_rate': 9.430052928723153e-06, 'epoch': 0.53}
+{'loss': 0.1594, 'grad_norm': 1.0983508551419094, 'learning_rate': 9.326571030931636e-06, 'epoch': 0.54}
+{'loss': 0.1592, 'grad_norm': 1.0540384746565128, 'learning_rate': 9.223161527109938e-06, 'epoch': 0.54}
+{'loss': 0.1497, 'grad_norm': 1.013896240691299, 'learning_rate': 9.119835533834332e-06, 'epoch': 0.54}
+{'loss': 0.1616, 'grad_norm': 0.9269848611350391, 'learning_rate': 9.016604158703654e-06, 'epoch': 0.55}
+{'loss': 0.1566, 'grad_norm': 1.0965146794657226, 'learning_rate': 8.913478499145255e-06, 'epoch': 0.55}
+{'loss': 0.1538, 'grad_norm': 1.0706518890427488, 'learning_rate': 8.810469641222001e-06, 'epoch': 0.55}
+{'loss': 0.1777, 'grad_norm': 1.3156261477872186, 'learning_rate': 8.707588658440511e-06, 'epoch': 0.56}
+{'loss': 0.1682, 'grad_norm': 1.017601213557495, 'learning_rate': 8.604846610560771e-06, 'epoch': 0.56}
+{'loss': 0.1526, 'grad_norm': 0.8894559962567037, 'learning_rate': 8.502254542407186e-06, 'epoch': 0.56}
+{'loss': 0.1413, 'grad_norm': 0.888061835529821, 'learning_rate': 8.399823482681263e-06, 'epoch': 0.57}
+{'loss': 0.1584, 'grad_norm': 1.015496134076267, 'learning_rate': 8.297564442776014e-06, 'epoch': 0.57}
+{'loss': 0.1484, 'grad_norm': 0.9558699196427752, 'learning_rate': 8.195488415592238e-06, 'epoch': 0.57}
+{'loss': 0.1494, 'grad_norm': 0.8944694543737749, 'learning_rate': 8.09360637435676e-06, 'epoch': 0.58}
+{'loss': 0.1675, 'grad_norm': 1.0126809228945568, 'learning_rate': 7.991929271442817e-06, 'epoch': 0.58}
+{'loss': 0.1573, 'grad_norm': 0.964290383125115, 'learning_rate': 7.89046803719267e-06, 'epoch': 0.58}
+{'loss': 0.153, 'grad_norm': 0.8972050879553554, 'learning_rate': 7.789233578742583e-06, 'epoch': 0.58}
+{'loss': 0.1569, 'grad_norm': 1.165804111539188, 'learning_rate': 7.688236778850307e-06, 'epoch': 0.59}
+{'loss': 0.1587, 'grad_norm': 0.9697771521944087, 'learning_rate': 7.587488494725157e-06, 'epoch': 0.59}
+{'loss': 0.1752, 'grad_norm': 1.2648151867653576, 'learning_rate': 7.48699955686089e-06, 'epoch': 0.59}
+{'loss': 0.1432, 'grad_norm': 0.8050697567024487, 'learning_rate': 7.3867807678713965e-06, 'epoch': 0.6}
+{'loss': 0.1613, 'grad_norm': 1.0672874802121832, 'learning_rate': 7.286842901329413e-06, 'epoch': 0.6}
+{'loss': 0.1538, 'grad_norm': 0.9448804403292876, 'learning_rate': 7.187196700608373e-06, 'epoch': 0.6}
+{'loss': 0.1566, 'grad_norm': 1.0584579415705195, 'learning_rate': 7.0878528777274814e-06, 'epoch': 0.61}
+{'loss': 0.1372, 'grad_norm': 0.78559815973966, 'learning_rate': 6.988822112200157e-06, 'epoch': 0.61}
+{'loss': 0.1489, 'grad_norm': 0.8685427830758223, 'learning_rate': 6.890115049885995e-06, 'epoch': 0.61}
+{'loss': 0.1417, 'grad_norm': 0.8653575139509984, 'learning_rate': 6.791742301846325e-06, 'epoch': 0.62}
+{'loss': 0.178, 'grad_norm': 1.1963626611972398, 'learning_rate': 6.693714443203507e-06, 'epoch': 0.62}
+{'loss': 0.1651, 'grad_norm': 1.0944687066635426, 'learning_rate': 6.59604201200412e-06, 'epoch': 0.62}
+{'loss': 0.1456, 'grad_norm': 0.9198129700627828, 'learning_rate': 6.498735508086094e-06, 'epoch': 0.63}
+{'loss': 0.1388, 'grad_norm': 0.8657321612528761, 'learning_rate': 6.40180539194999e-06, 'epoch': 0.63}
+{'loss': 0.1548, 'grad_norm': 1.0466027535364424, 'learning_rate': 6.305262083634488e-06, 'epoch': 0.63}
+{'loss': 0.1407, 'grad_norm': 0.9492658868766195, 'learning_rate': 6.209115961596208e-06, 'epoch': 0.64}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.1444, 'grad_norm': 1.0072070020243222, 'learning_rate': 6.113377361594048e-06, 'epoch': 0.64}
+saving llm to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-200/llm
+saving vision_tower to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-200/vision_tower
+saving mm_projector to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-200/mm_projector
+  warnings.warn(
+/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py:744: UserWarning: c10d::broadcast_: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at ../torch/csrc/autograd/autograd_not_implemented_fallback.cpp:63.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+                                                                                                                                                                                                                                                                                                                             
+{'loss': 0.1466, 'grad_norm': 0.9712324828521226, 'learning_rate': 6.018056575578075e-06, 'epoch': 0.64}
+{'loss': 0.1338, 'grad_norm': 0.7578022875866353, 'learning_rate': 5.923163850583114e-06, 'epoch': 0.65}
+{'loss': 0.1501, 'grad_norm': 0.8532518289692932, 'learning_rate': 5.828709387627219e-06, 'epoch': 0.65}
+{'loss': 0.1469, 'grad_norm': 0.9452603743534862, 'learning_rate': 5.7347033406150494e-06, 'epoch': 0.65}
+{'loss': 0.1511, 'grad_norm': 0.9938896025478723, 'learning_rate': 5.64115581524629e-06, 'epoch': 0.65}
+{'loss': 0.1471, 'grad_norm': 0.9331589562928255, 'learning_rate': 5.548076867929331e-06, 'epoch': 0.66}
+{'loss': 0.1419, 'grad_norm': 0.947138486014858, 'learning_rate': 5.455476504700161e-06, 'epoch': 0.66}
+{'loss': 0.1507, 'grad_norm': 1.0663604681801806, 'learning_rate': 5.3633646801467255e-06, 'epoch': 0.66}
+{'loss': 0.1582, 'grad_norm': 1.0420809278208296, 'learning_rate': 5.271751296338823e-06, 'epoch': 0.67}
+{'loss': 0.1436, 'grad_norm': 0.8718570300861141, 'learning_rate': 5.1806462017635775e-06, 'epoch': 0.67}
+{'loss': 0.1468, 'grad_norm': 0.8740722402739248, 'learning_rate': 5.090059190266779e-06, 'epoch': 0.67}
+{'loss': 0.1438, 'grad_norm': 0.8176976570628016, 'learning_rate': 5.000000000000003e-06, 'epoch': 0.68}
+{'loss': 0.1609, 'grad_norm': 0.9623724520373229, 'learning_rate': 4.910478312373757e-06, 'epoch': 0.68}
+{'loss': 0.1592, 'grad_norm': 0.9816689224605686, 'learning_rate': 4.821503751016746e-06, 'epoch': 0.68}
+{'loss': 0.1452, 'grad_norm': 2.61861928859434, 'learning_rate': 4.733085880741301e-06, 'epoch': 0.69}
+{'loss': 0.1544, 'grad_norm': 1.0037534178128975, 'learning_rate': 4.645234206515171e-06, 'epoch': 0.69}
+{'loss': 0.1508, 'grad_norm': 0.9703748290763611, 'learning_rate': 4.557958172439726e-06, 'epoch': 0.69}
+{'loss': 0.1502, 'grad_norm': 0.8769915965090734, 'learning_rate': 4.471267160734731e-06, 'epoch': 0.7}
+{'loss': 0.1649, 'grad_norm': 1.0900676091922472, 'learning_rate': 4.385170490729712e-06, 'epoch': 0.7}
+{'loss': 0.1606, 'grad_norm': 0.9893779255187127, 'learning_rate': 4.299677417862174e-06, 'epoch': 0.7}
+{'loss': 0.1334, 'grad_norm': 0.7741544092752555, 'learning_rate': 4.214797132682597e-06, 'epoch': 0.71}
+{'loss': 0.1468, 'grad_norm': 0.9353469795314212, 'learning_rate': 4.130538759866457e-06, 'epoch': 0.71}
+{'loss': 0.1505, 'grad_norm': 0.8864672914931347, 'learning_rate': 4.046911357233343e-06, 'epoch': 0.71}
+{'loss': 0.1572, 'grad_norm': 0.9886346161457243, 'learning_rate': 3.9639239147731865e-06, 'epoch': 0.72}
+{'loss': 0.1435, 'grad_norm': 0.9005762199566066, 'learning_rate': 3.881585353679891e-06, 'epoch': 0.72}
+{'loss': 0.1454, 'grad_norm': 0.9074982798208274, 'learning_rate': 3.799904525392251e-06, 'epoch': 0.72}
+{'loss': 0.1426, 'grad_norm': 0.888644928051466, 'learning_rate': 3.718890210642442e-06, 'epoch': 0.73}
+{'loss': 0.1418, 'grad_norm': 0.8678179488715408, 'learning_rate': 3.638551118512089e-06, 'epoch': 0.73}
+{'loss': 0.1412, 'grad_norm': 0.8908546620678724, 'learning_rate': 3.558895885496023e-06, 'epoch': 0.73}
+{'loss': 0.1395, 'grad_norm': 0.7547533850320673, 'learning_rate': 3.479933074573858e-06, 'epoch': 0.73}
+{'loss': 0.1398, 'grad_norm': 0.8208332205874257, 'learning_rate': 3.401671174289469e-06, 'epoch': 0.74}
+{'loss': 0.1399, 'grad_norm': 0.836068724495379, 'learning_rate': 3.3241185978384636e-06, 'epoch': 0.74}
+{'loss': 0.1467, 'grad_norm': 0.8628433210377779, 'learning_rate': 3.2472836821637744e-06, 'epoch': 0.74}
+{'loss': 0.1469, 'grad_norm': 0.9384275866111736, 'learning_rate': 3.1711746870594083e-06, 'epoch': 0.75}
+{'loss': 0.1391, 'grad_norm': 0.8303917902296016, 'learning_rate': 3.0957997942825337e-06, 'epoch': 0.75}
+{'loss': 0.144, 'grad_norm': 0.8742142574061255, 'learning_rate': 3.021167106673928e-06, 'epoch': 0.75}
+{'loss': 0.1485, 'grad_norm': 1.0592418956789524, 'learning_rate': 2.94728464728693e-06, 'epoch': 0.76}
+{'loss': 0.1468, 'grad_norm': 0.8918825953563906, 'learning_rate': 2.8741603585249312e-06, 'epoch': 0.76}
+{'loss': 0.1433, 'grad_norm': 0.8520931926164975, 'learning_rate': 2.8018021012875994e-06, 'epoch': 0.76}
+{'loss': 0.1366, 'grad_norm': 0.801906704279557, 'learning_rate': 2.7302176541257984e-06, 'epoch': 0.77}
+{'loss': 0.1437, 'grad_norm': 0.9513371508743972, 'learning_rate': 2.6594147124053983e-06, 'epoch': 0.77}
+{'loss': 0.1458, 'grad_norm': 0.8246615168090872, 'learning_rate': 2.5894008874800323e-06, 'epoch': 0.77}
+{'loss': 0.147, 'grad_norm': 0.8940909584507057, 'learning_rate': 2.5201837058728506e-06, 'epoch': 0.78}
+{'loss': 0.1308, 'grad_norm': 0.7385643234956878, 'learning_rate': 2.451770608467432e-06, 'epoch': 0.78}
+{'loss': 0.143, 'grad_norm': 0.8839373613147036, 'learning_rate': 2.3841689497078746e-06, 'epoch': 0.78}
+{'loss': 0.1496, 'grad_norm': 1.0891713509747458, 'learning_rate': 2.317385996808195e-06, 'epoch': 0.79}
+{'loss': 0.1433, 'grad_norm': 0.8503068200428485, 'learning_rate': 2.251428928971102e-06, 'epoch': 0.79}
+{'loss': 0.1455, 'grad_norm': 0.8658105833355381, 'learning_rate': 2.186304836616221e-06, 'epoch': 0.79}
+{'loss': 0.1464, 'grad_norm': 1.0179398124630585, 'learning_rate': 2.122020720617869e-06, 'epoch': 0.8}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.145, 'grad_norm': 0.911118625519237, 'learning_rate': 2.058583491552465e-06, 'epoch': 0.8}
+{'loss': 0.1388, 'grad_norm': 0.7878545451229721, 'learning_rate': 1.9959999689556407e-06, 'epoch': 0.8}
+{'loss': 0.1429, 'grad_norm': 0.922789240029654, 'learning_rate': 1.9342768805891176e-06, 'epoch': 0.81}
+{'loss': 0.1348, 'grad_norm': 0.8053123642560203, 'learning_rate': 1.8734208617174986e-06, 'epoch': 0.81}
+{'loss': 0.1424, 'grad_norm': 0.991439804354426, 'learning_rate': 1.813438454394948e-06, 'epoch': 0.81}
+{'loss': 0.1378, 'grad_norm': 0.8130469858388253, 'learning_rate': 1.7543361067619269e-06, 'epoch': 0.81}
+{'loss': 0.1545, 'grad_norm': 1.0714299882593388, 'learning_rate': 1.6961201723520248e-06, 'epoch': 0.82}
+{'loss': 0.1418, 'grad_norm': 0.915660422561035, 'learning_rate': 1.6387969094089318e-06, 'epoch': 0.82}
+{'loss': 0.1459, 'grad_norm': 0.9731085346638415, 'learning_rate': 1.5823724802136863e-06, 'epoch': 0.82}
+{'loss': 0.1389, 'grad_norm': 0.8363179035741009, 'learning_rate': 1.5268529504222262e-06, 'epoch': 0.83}
+{'loss': 0.1347, 'grad_norm': 0.805453874810979, 'learning_rate': 1.4722442884133214e-06, 'epoch': 0.83}
+{'loss': 0.1477, 'grad_norm': 0.9511366560590986, 'learning_rate': 1.4185523646469822e-06, 'epoch': 0.83}
+{'loss': 0.1444, 'grad_norm': 0.8684344060154319, 'learning_rate': 1.3657829510333653e-06, 'epoch': 0.84}
+{'loss': 0.1307, 'grad_norm': 0.7777801012782908, 'learning_rate': 1.313941720312303e-06, 'epoch': 0.84}
+{'loss': 0.1533, 'grad_norm': 0.9295805236044871, 'learning_rate': 1.263034245443473e-06, 'epoch': 0.84}
+{'loss': 0.1508, 'grad_norm': 0.8890294515472869, 'learning_rate': 1.2130659990073146e-06, 'epoch': 0.85}
+{'loss': 0.1457, 'grad_norm': 0.8677961817817078, 'learning_rate': 1.1640423526166987e-06, 'epoch': 0.85}
+{'loss': 0.146, 'grad_norm': 0.8394505584846577, 'learning_rate': 1.1159685763395113e-06, 'epoch': 0.85}
+{'loss': 0.1343, 'grad_norm': 0.754124984008761, 'learning_rate': 1.0688498381320855e-06, 'epoch': 0.86}
+{'loss': 0.145, 'grad_norm': 0.9063298570106214, 'learning_rate': 1.022691203283661e-06, 'epoch': 0.86}
+{'loss': 0.1548, 'grad_norm': 1.0463853293207612, 'learning_rate': 9.77497633871868e-07, 'epoch': 0.86}
+{'loss': 0.1483, 'grad_norm': 0.9132112192674247, 'learning_rate': 9.332739882292752e-07, 'epoch': 0.87}
+{'loss': 0.1359, 'grad_norm': 0.8392234243342045, 'learning_rate': 8.900250204211513e-07, 'epoch': 0.87}
+{'loss': 0.1474, 'grad_norm': 0.9264694801906538, 'learning_rate': 8.477553797343729e-07, 'epoch': 0.87}
+{'loss': 0.1391, 'grad_norm': 0.8489977619549861, 'learning_rate': 8.06469610177636e-07, 'epoch': 0.88}
+{'loss': 0.1257, 'grad_norm': 0.759279945714236, 'learning_rate': 7.661721499929753e-07, 'epoch': 0.88}
+{'loss': 0.1252, 'grad_norm': 0.7660013649510953, 'learning_rate': 7.268673311786378e-07, 'epoch': 0.88}
+{'loss': 0.1474, 'grad_norm': 0.9545626422501258, 'learning_rate': 6.885593790234057e-07, 'epoch': 0.88}
+{'loss': 0.1456, 'grad_norm': 0.8968404798855396, 'learning_rate': 6.512524116523633e-07, 'epoch': 0.89}
+{'loss': 0.1374, 'grad_norm': 0.875711303928122, 'learning_rate': 6.149504395842087e-07, 'epoch': 0.89}
+{'loss': 0.1361, 'grad_norm': 0.7531532938732991, 'learning_rate': 5.796573653001091e-07, 'epoch': 0.89}
+{'loss': 0.1452, 'grad_norm': 0.8981450593670469, 'learning_rate': 5.453769828241872e-07, 'epoch': 0.9}
+{'loss': 0.1441, 'grad_norm': 0.9147221558342404, 'learning_rate': 5.121129773156663e-07, 'epoch': 0.9}
+{'loss': 0.1393, 'grad_norm': 0.8724097296828268, 'learning_rate': 4.798689246727006e-07, 'epoch': 0.9}
+{'loss': 0.1381, 'grad_norm': 0.9324113829276621, 'learning_rate': 4.4864829114798394e-07, 'epoch': 0.91}
+{'loss': 0.1229, 'grad_norm': 0.7050264401207437, 'learning_rate': 4.184544329761009e-07, 'epoch': 0.91}
+{'loss': 0.1479, 'grad_norm': 1.0312080111120916, 'learning_rate': 3.8929059601275463e-07, 'epoch': 0.91}
+{'loss': 0.1334, 'grad_norm': 0.8571470267541479, 'learning_rate': 3.611599153858214e-07, 'epoch': 0.92}
+{'loss': 0.1393, 'grad_norm': 0.8451991623412172, 'learning_rate': 3.3406541515832e-07, 'epoch': 0.92}
+{'loss': 0.1419, 'grad_norm': 0.8994989982966703, 'learning_rate': 3.080100080033388e-07, 'epoch': 0.92}
+{'loss': 0.135, 'grad_norm': 0.7888658199794647, 'learning_rate': 2.829964948909048e-07, 'epoch': 0.93}
+{'loss': 0.1371, 'grad_norm': 0.8479075784091042, 'learning_rate': 2.5902756478688674e-07, 'epoch': 0.93}
+{'loss': 0.1402, 'grad_norm': 0.8613048437713369, 'learning_rate': 2.3610579436392999e-07, 'epoch': 0.93}
+{'loss': 0.1399, 'grad_norm': 0.9373787654555621, 'learning_rate': 2.1423364772445886e-07, 'epoch': 0.94}
+{'loss': 0.1332, 'grad_norm': 0.9024869054310624, 'learning_rate': 1.9341347613579086e-07, 'epoch': 0.94}
+{'loss': 0.1265, 'grad_norm': 0.804170238850855, 'learning_rate': 1.7364751777736334e-07, 'epoch': 0.94}
+{'loss': 0.1316, 'grad_norm': 0.8407258499815212, 'learning_rate': 1.5493789750014032e-07, 'epoch': 0.95}
+{'loss': 0.1367, 'grad_norm': 0.7978200037604134, 'learning_rate': 1.3728662659818205e-07, 'epoch': 0.95}
+{'loss': 0.1395, 'grad_norm': 0.8363865050029247, 'learning_rate': 1.206956025924333e-07, 'epoch': 0.95}
+{'loss': 0.1296, 'grad_norm': 0.7432222481597842, 'learning_rate': 1.0516660902673448e-07, 'epoch': 0.96}
+0 AutoResumeHook: Checking whether to suspend...
+{'loss': 0.136, 'grad_norm': 0.8394130742430963, 'learning_rate': 9.070131527609604e-08, 'epoch': 0.96}
+saving llm to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-300/llm
+saving vision_tower to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-300/vision_tower
+saving mm_projector to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-300/mm_projector
+  warnings.warn(
+/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py:744: UserWarning: c10d::broadcast_: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at ../torch/csrc/autograd/autograd_not_implemented_fallback.cpp:63.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 313/313 [1:37:09<00:00, 17.90s/it]/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/nn/modules/module.py:1898: UserWarning: Positional args are being deprecated, use kwargs instead. Refer to https://pytorch.org/docs/master/generated/torch.nn.Module.html#torch.nn.Module.state_dict for details.
+{'loss': 0.1421, 'grad_norm': 0.7853422131018143, 'learning_rate': 7.730127636723539e-08, 'epoch': 0.96}
+{'loss': 0.131, 'grad_norm': 0.7388772709975591, 'learning_rate': 6.496793281141056e-08, 'epoch': 0.96}
+{'loss': 0.1324, 'grad_norm': 0.827228853577323, 'learning_rate': 5.37026104495697e-08, 'epoch': 0.97}
+{'loss': 0.1398, 'grad_norm': 0.8733509694626567, 'learning_rate': 4.350652030981395e-08, 'epoch': 0.97}
+{'loss': 0.1576, 'grad_norm': 0.983097155177531, 'learning_rate': 3.438075847721933e-08, 'epoch': 0.97}
+{'loss': 0.1374, 'grad_norm': 0.8582954169230579, 'learning_rate': 2.6326305976001054e-08, 'epoch': 0.98}
+{'loss': 0.132, 'grad_norm': 0.8110318762161834, 'learning_rate': 1.9344028664056715e-08, 'epoch': 0.98}
+{'loss': 0.1382, 'grad_norm': 0.9148527026898571, 'learning_rate': 1.3434677139885222e-08, 'epoch': 0.98}
+{'loss': 0.1291, 'grad_norm': 0.7631768398418143, 'learning_rate': 8.59888666189579e-09, 'epoch': 0.99}
+{'loss': 0.1283, 'grad_norm': 0.7423677435417204, 'learning_rate': 4.837177080119215e-09, 'epoch': 0.99}
+{'loss': 0.139, 'grad_norm': 0.8215387174477947, 'learning_rate': 2.149952780321485e-09, 'epoch': 0.99}
+{'loss': 0.1435, 'grad_norm': 0.911438574682127, 'learning_rate': 5.375026405352035e-10, 'epoch': 1.0}
+{'loss': 0.1384, 'grad_norm': 0.8899551560375545, 'learning_rate': 0.0, 'epoch': 1.0}
+saving llm to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-313/llm
+saving vision_tower to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-313/vision_tower
+saving mm_projector to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/tmp-checkpoint-313/mm_projector
+  warnings.warn(
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 313/313 [1:38:42<00:00, 18.92s/it]
+{'train_runtime': 5924.5975, 'train_samples_per_second': 3.381, 'train_steps_per_second': 0.053, 'train_loss': 0.22078759544573653, 'epoch': 1.0}
+saving llm to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/llm
+saving vision_tower to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/vision_tower
+saving mm_projector to /data/shared/Qwen/mydisk/output/NVILA-Lite-8B-SINGLE_PRISM_20K-20251105_143127/model/mm_projector

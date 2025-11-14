@@ -1,0 +1,28 @@
+{"time":"2025-11-09T20:01:31.159745996Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-09T20:01:31.624312242Z","level":"INFO","msg":"stream: created new stream","id":"05wnm97e"}
+{"time":"2025-11-09T20:01:31.624549468Z","level":"INFO","msg":"handler: started","stream_id":"05wnm97e"}
+{"time":"2025-11-09T20:01:31.624832561Z","level":"INFO","msg":"stream: started","id":"05wnm97e"}
+{"time":"2025-11-09T20:01:31.624881104Z","level":"INFO","msg":"sender: started","stream_id":"05wnm97e"}
+{"time":"2025-11-09T20:01:31.624870065Z","level":"INFO","msg":"writer: started","stream_id":"05wnm97e"}
+{"time":"2025-11-10T17:24:05.445535603Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.148.0.20:50458->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2025-11-10T18:13:47.796940229Z","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/cheolhong0916-seoul-national-university/vila/05wnm97e/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2025-11-11T00:40:43.276017096Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T00:40:47.54127336Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":109180}
+{"time":"2025-11-11T00:41:15.614974119Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T00:41:20.380805825Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":32}
+{"time":"2025-11-11T06:00:14.520640653Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":128675}
+{"time":"2025-11-11T06:00:15.464530321Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T06:00:28.69719185Z","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/cheolhong0916-seoul-national-university/vila/05wnm97e/file_stream","body":"{\"error\":\"An internal error occurred. Please contact support.\"}"}
+{"time":"2025-11-11T06:00:47.778992833Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T06:01:21.868368013Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T06:01:26.186008454Z","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/cheolhong0916-seoul-national-university/vila/05wnm97e/file_stream","body":"{\"error\":\"An internal error occurred. Please contact support.\"}"}
+{"time":"2025-11-11T06:02:00.431900655Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2025-11-11T06:02:25.864926252Z","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/cheolhong0916-seoul-national-university/vila/05wnm97e/file_stream","body":"{\"error\":\"An internal error occurred. Please contact support.\"}"}
+{"time":"2025-11-11T06:02:46.587737701Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2025-11-11T06:03:27.152511682Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":173}
+{"time":"2025-11-11T11:35:01.796475484Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.148.0.20:52408->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2025-11-11T14:59:59.177965647Z","level":"INFO","msg":"stream: closing","id":"05wnm97e"}
+{"time":"2025-11-11T15:00:02.056164866Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-11T15:00:02.609007783Z","level":"INFO","msg":"handler: closed","stream_id":"05wnm97e"}
+{"time":"2025-11-11T15:00:02.609900895Z","level":"INFO","msg":"sender: closed","stream_id":"05wnm97e"}
+{"time":"2025-11-11T15:00:02.6099522Z","level":"INFO","msg":"stream: closed","id":"05wnm97e"}

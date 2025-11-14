@@ -1,0 +1,11 @@
+{"time":"2025-11-05T14:33:02.438611023Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-05T14:33:04.393996056Z","level":"INFO","msg":"stream: created new stream","id":"aabm6v6s"}
+{"time":"2025-11-05T14:33:04.394156755Z","level":"INFO","msg":"handler: started","stream_id":"aabm6v6s"}
+{"time":"2025-11-05T14:33:04.394300405Z","level":"INFO","msg":"stream: started","id":"aabm6v6s"}
+{"time":"2025-11-05T14:33:04.394334168Z","level":"INFO","msg":"writer: started","stream_id":"aabm6v6s"}
+{"time":"2025-11-05T14:33:04.394341381Z","level":"INFO","msg":"sender: started","stream_id":"aabm6v6s"}
+{"time":"2025-11-05T16:10:07.690562258Z","level":"INFO","msg":"stream: closing","id":"aabm6v6s"}
+{"time":"2025-11-05T16:10:09.090163667Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-05T16:10:09.564485037Z","level":"INFO","msg":"handler: closed","stream_id":"aabm6v6s"}
+{"time":"2025-11-05T16:10:09.564608141Z","level":"INFO","msg":"sender: closed","stream_id":"aabm6v6s"}
+{"time":"2025-11-05T16:10:09.564622391Z","level":"INFO","msg":"stream: closed","id":"aabm6v6s"}

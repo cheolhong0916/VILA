@@ -1,0 +1,76 @@
+  0%|                                                                                                                                                                                                                                 | 0/1250 [00:00<?, ?it/s]/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py:744: UserWarning: c10d::broadcast_: an autograd kernel was not registered to the Autograd key(s) but we are trying to backprop through it. This may lead to silently incorrect behavior. This behavior is deprecated and will be removed in a future version of PyTorch. If your operator is differentiable, please ensure you have registered an autograd kernel to the correct Autograd key (e.g. DispatchKey::Autograd, DispatchKey::CompositeImplicitAutograd). If your operator is not differentiable, or to squash this warning and use the previous behavior, please register torch::CppFunction::makeFallthrough() to DispatchKey::Autograd. (Triggered internally at ../torch/csrc/autograd/autograd_not_implemented_fallback.cpp:63.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+[2025-11-05 22:15:23,625] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+  0%|▍                                                                                                                                                                             | 3/1250 [01:27<9:23:33, 27.12s/it]Traceback (most recent call last):       
+{'loss': 1.8924, 'grad_norm': 25.45788360492296, 'learning_rate': 5.263157894736843e-07, 'epoch': 0.0}
+{'loss': 1.937, 'grad_norm': 27.72268381089385, 'learning_rate': 1.0526315789473685e-06, 'epoch': 0.0}
+[2025-11-05 22:16:09,454] [WARNING] [stage3.py:1850:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 1.9222, 'grad_norm': 26.380671482413693, 'learning_rate': 1.5789473684210526e-06, 'epoch': 0.0}
+  File "/data/shared/Qwen/VILA/llava/train/train_mem.py", line 49, in <module>
+    train()
+  File "/data/shared/Qwen/VILA/llava/train/train.py", line 893, in train
+    trainer.train(resume_from_checkpoint=resume_from_checkpoint)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/transformers/trainer.py", line 2122, in train
+    return inner_training_loop(
+  File "/data/shared/Qwen/VILA/llava/train/llava_trainer.py", line 665, in _inner_training_loop
+    return super()._inner_training_loop(batch_size, *args, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/transformers/trainer.py", line 2474, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/data/shared/Qwen/VILA/llava/train/transformer_normalize_monkey_patch.py", line 247, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/accelerate/accelerator.py", line 2188, in backward
+    self.deepspeed_engine_wrapped.backward(loss, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 166, in backward
+    self.engine.backward(loss, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/utils/nvtx.py", line 15, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1861, in backward
+    self.optimizer.backward(loss, retain_graph=retain_graph)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/utils/nvtx.py", line 15, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/zero/stage3.py", line 1993, in backward
+    self.loss_scaler.backward(loss.float(), retain_graph=retain_graph)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/fp16/loss_scaler.py", line 63, in backward
+    scaled_loss.backward(retain_graph=retain_graph)
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/shared/Qwen/VILA/llava/train/train_mem.py", line 49, in <module>
+[rank0]:     train()
+[rank0]:   File "/data/shared/Qwen/VILA/llava/train/train.py", line 893, in train
+[rank0]:     trainer.train(resume_from_checkpoint=resume_from_checkpoint)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/transformers/trainer.py", line 2122, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/data/shared/Qwen/VILA/llava/train/llava_trainer.py", line 665, in _inner_training_loop
+[rank0]:     return super()._inner_training_loop(batch_size, *args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/transformers/trainer.py", line 2474, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:   File "/data/shared/Qwen/VILA/llava/train/transformer_normalize_monkey_patch.py", line 247, in training_step
+[rank0]:     self.accelerator.backward(loss, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/accelerate/accelerator.py", line 2188, in backward
+[rank0]:     self.deepspeed_engine_wrapped.backward(loss, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 166, in backward
+[rank0]:     self.engine.backward(loss, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/utils/nvtx.py", line 15, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1861, in backward
+[rank0]:     self.optimizer.backward(loss, retain_graph=retain_graph)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/utils/nvtx.py", line 15, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/zero/stage3.py", line 1993, in backward
+[rank0]:     self.loss_scaler.backward(loss.float(), retain_graph=retain_graph)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/deepspeed/runtime/fp16/loss_scaler.py", line 63, in backward
+[rank0]:     scaled_loss.backward(retain_graph=retain_graph)
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+[rank0]:     torch.autograd.backward(
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+[rank0]:     _engine_run_backward(
+[rank0]:   File "/root/miniconda3/envs/vila/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+[rank0]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank0]: KeyboardInterrupt

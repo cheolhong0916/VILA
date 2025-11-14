@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":19360},"_runtime":19360,"total_flos":0,"train_loss":0.2632195521116257,"train/loss":0.1953,"train/learning_rate":0,"train_runtime":19353.492,"train_steps_per_second":0.065,"train/grad_norm":1.3300954205103293,"train/epoch":1,"_timestamp":1.7626237141061883e+09,"_step":1250,"train_samples_per_second":4.134,"train/global_step":1250}

@@ -1,0 +1,6 @@
+{"time":"2025-11-06T13:21:01.426694587Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-06T13:21:01.954394902Z","level":"INFO","msg":"stream: created new stream","id":"yjrmsdej"}
+{"time":"2025-11-06T13:21:01.955261589Z","level":"INFO","msg":"stream: started","id":"yjrmsdej"}
+{"time":"2025-11-06T13:21:01.959402945Z","level":"INFO","msg":"handler: started","stream_id":"yjrmsdej"}
+{"time":"2025-11-06T13:21:01.959628248Z","level":"INFO","msg":"writer: started","stream_id":"yjrmsdej"}
+{"time":"2025-11-06T13:21:01.959902546Z","level":"INFO","msg":"sender: started","stream_id":"yjrmsdej"}

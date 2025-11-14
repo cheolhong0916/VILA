@@ -1,0 +1,109 @@
+_wandb:
+    value:
+        cli_version: 0.22.3
+        e:
+            k3xwk91jvi070dkfnyp1bbn58phemuj1:
+                args:
+                    - --deepspeed
+                    - scripts/zero3.json
+                    - --model_name_or_path
+                    - Efficient-Large-Model/NVILA-Lite-8B
+                    - --data_mixture
+                    - TOP3_ACTION_REASONING_80K
+                    - --vision_tower
+                    - Efficient-Large-Model/paligemma-siglip-so400m-patch14-448
+                    - --mm_vision_select_feature
+                    - cls_patch
+                    - --mm_projector
+                    - mlp_downsample_3x3_fix
+                    - --tune_vision_tower
+                    - "True"
+                    - --tune_mm_projector
+                    - "True"
+                    - --tune_language_model
+                    - "True"
+                    - --mm_vision_select_layer
+                    - "-2"
+                    - --mm_use_im_start_end
+                    - "False"
+                    - --mm_use_im_patch_token
+                    - "False"
+                    - --image_aspect_ratio
+                    - dynamic
+                    - --bf16
+                    - "True"
+                    - --output_dir
+                    - /data/shared/Qwen/mydisk/output/TOP3/NVILA-Lite-8B-TOP3_ACTION_REASONING_80K-20251105_221723/model
+                    - --num_train_epochs
+                    - "1"
+                    - --per_device_train_batch_size
+                    - "4"
+                    - --gradient_accumulation_steps
+                    - "4"
+                    - --evaluation_strategy
+                    - "no"
+                    - --save_strategy
+                    - steps
+                    - --save_steps
+                    - "100"
+                    - --save_total_limit
+                    - "1"
+                    - --learning_rate
+                    - "2e-5"
+                    - --weight_decay
+                    - "0."
+                    - --warmup_ratio
+                    - "0.03"
+                    - --lr_scheduler_type
+                    - cosine
+                    - --logging_steps
+                    - "1"
+                    - --model_max_length
+                    - "4096"
+                    - --gradient_checkpointing
+                    - "True"
+                    - --dataloader_num_workers
+                    - "16"
+                    - --vflan_no_system_prompt
+                    - "True"
+                    - --run_name
+                    - NVILA-Lite-8B-TOP3_ACTION_REASONING_80K-20251105_221723
+                    - --report_to
+                    - wandb
+                codePath: llava/train/train_mem.py
+                codePathLocal: llava/train/train_mem.py
+                email: cheolhong0916@gmail.com
+                executable: /root/miniconda3/envs/vila/bin/python3.10
+                git:
+                    commit: 9315b7f1cdbed30abff136635b07cc24cba3fc67
+                    remote: https://github.com/cheolhong0916/VILA.git
+                host: luke-a100-instance-2
+                os: Linux-5.10.0-35-cloud-amd64-x86_64-with-glibc2.35
+                program: /data/shared/Qwen/VILA/llava/train/train_mem.py
+                python: CPython 3.10.14
+                root: /data/shared/Qwen/VILA
+                startedAt: "2025-11-05T22:18:40.549415Z"
+                writerId: k3xwk91jvi070dkfnyp1bbn58phemuj1
+        m: []
+        python_version: 3.10.14
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 50
+                - 51
+                - 53
+                - 63
+                - 71
+                - 98
+                - 105
+            "3":
+                - 13
+            "4": 3.10.14
+            "5": 0.22.3
+            "6": 4.46.0
+            "12": 0.22.3
+            "13": linux-x86_64

@@ -1,5 +1,166 @@
 ---
-dummy:
-    _target_: llava.data.DummyDataset
-    num_instances: 10000
-    comments: dummy dataset for testing
+# Fine-tuning-data individual datasets (20k)
+SINGLE_PRISM_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_PRISM_20k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_REFSPATIAL_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_ROBOSPATIAL_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_RoboSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SAT_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_SAT_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SPATIAL457_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_Spatial457_20k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SPAR7M_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_SPAR-7M_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+# Fine-tuning-data individual datasets (80k)
+SINGLE_PRISM_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_PRISM_80k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_REFSPATIAL_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_ROBOSPATIAL_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_RoboSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SAT_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_SAT_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SPATIAL457_23K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_Spatial457_23.8k.json
+    media_dir: /data/shared/Qwen/
+
+SINGLE_SPAR7M_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/single_SPAR-7M_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+# Fine-tuning-data Top3 similar datasets to each task type of ERQA (20k)
+TOP3_ACTION_REASONING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_action_reasoning_PRISM_SAT_RefSpatial_20k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_MULTIVIEW_REASONING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_OTHER_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_other_RefSpatial_SAT_20k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_POINTING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_pointing_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_SPATIAL_REASONING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_spatial_reasoning_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_STATE_ESTIMATION_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_state_estimation_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_TASK_REASONING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_task_reasoning_RefSpatial_20.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_TRAJECTORY_REASONING_20K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_trajectory_reasoning_SAT_RefSpatial_20k.json
+    media_dir: /data/shared/Qwen/
+
+# Fine-tuning-data Top3 similar datasets to each task type of ERQA (80k)
+TOP3_ACTION_REASONING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_action_reasoning_PRISM_SAT_RefSpatial_80k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_MULTIVIEW_REASONING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_pointing_spatial_reasoning_state_estimation_task_reasoning_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_OTHER_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_other_RefSpatial_SAT_80k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_POINTING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_pointing_spatial_reasoning_state_estimation_task_reasoning_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_SPATIAL_REASONING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_pointing_spatial_reasoning_state_estimation_task_reasoning_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_STATE_ESTIMATION_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_pointing_spatial_reasoning_state_estimation_task_reasoning_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_TASK_REASONING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_multi-view_reasoning_pointing_spatial_reasoning_state_estimation_task_reasoning_RefSpatial_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+TOP3_TRAJECTORY_REASONING_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/top3_trajectory_reasoning_SAT_RefSpatial_80k.json
+    media_dir: /data/shared/Qwen/
+
+
+# Large Scale Datasets
+ALL_RESOURCES_400K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/all_sources_Spatial457_SAT_RefSpatial_SPAR-7M_RoboSpatial_PRISM_400.0k.json
+    media_dir: /data/shared/Qwen/
+
+DATA_SCALE_EXP_80K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/data_scale_exp_SAT_RefSpatial_SPAR-7M_RoboSpatial_PRISM_80.0k.json
+    media_dir: /data/shared/Qwen/
+
+DATA_SCALE_EXP_400K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/data_scale_exp_SAT_RefSpatial_SPAR-7M_RoboSpatial_PRISM_400.0k.json
+    media_dir: /data/shared/Qwen/
+
+DATA_SCALE_EXP_800K:
+    _target_: llava.data.LLaVADataset
+    data_path: /data/shared/Qwen/Fine-tuning-data/data_scale_exp_SAT_RefSpatial_SPAR-7M_RoboSpatial_PRISM_800.0k.json
+    media_dir: /data/shared/Qwen/

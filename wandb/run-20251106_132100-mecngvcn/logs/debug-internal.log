@@ -1,0 +1,6 @@
+{"time":"2025-11-06T13:21:01.234761553Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-06T13:21:01.768425234Z","level":"INFO","msg":"stream: created new stream","id":"mecngvcn"}
+{"time":"2025-11-06T13:21:01.768822001Z","level":"INFO","msg":"handler: started","stream_id":"mecngvcn"}
+{"time":"2025-11-06T13:21:01.771078035Z","level":"INFO","msg":"stream: started","id":"mecngvcn"}
+{"time":"2025-11-06T13:21:01.773821156Z","level":"INFO","msg":"writer: started","stream_id":"mecngvcn"}
+{"time":"2025-11-06T13:21:01.774163616Z","level":"INFO","msg":"sender: started","stream_id":"mecngvcn"}

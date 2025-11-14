@@ -1,0 +1,11 @@
+{"time":"2025-11-05T16:13:47.906522055Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-05T16:13:48.302933747Z","level":"INFO","msg":"stream: created new stream","id":"abbvnyl8"}
+{"time":"2025-11-05T16:13:48.303237353Z","level":"INFO","msg":"handler: started","stream_id":"abbvnyl8"}
+{"time":"2025-11-05T16:13:48.303918056Z","level":"INFO","msg":"stream: started","id":"abbvnyl8"}
+{"time":"2025-11-05T16:13:48.304216736Z","level":"INFO","msg":"writer: started","stream_id":"abbvnyl8"}
+{"time":"2025-11-05T16:13:48.304340836Z","level":"INFO","msg":"sender: started","stream_id":"abbvnyl8"}
+{"time":"2025-11-05T17:55:35.692328836Z","level":"INFO","msg":"stream: closing","id":"abbvnyl8"}
+{"time":"2025-11-05T17:55:37.093070992Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-05T17:55:37.38019915Z","level":"INFO","msg":"handler: closed","stream_id":"abbvnyl8"}
+{"time":"2025-11-05T17:55:37.380337969Z","level":"INFO","msg":"sender: closed","stream_id":"abbvnyl8"}
+{"time":"2025-11-05T17:55:37.380352572Z","level":"INFO","msg":"stream: closed","id":"abbvnyl8"}

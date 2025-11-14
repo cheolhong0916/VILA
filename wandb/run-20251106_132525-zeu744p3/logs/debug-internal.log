@@ -1,0 +1,12 @@
+{"time":"2025-11-06T13:25:25.759178794Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-06T13:25:26.171011232Z","level":"INFO","msg":"stream: created new stream","id":"zeu744p3"}
+{"time":"2025-11-06T13:25:26.171512703Z","level":"INFO","msg":"handler: started","stream_id":"zeu744p3"}
+{"time":"2025-11-06T13:25:26.17194217Z","level":"INFO","msg":"stream: started","id":"zeu744p3"}
+{"time":"2025-11-06T13:25:26.174578592Z","level":"INFO","msg":"writer: started","stream_id":"zeu744p3"}
+{"time":"2025-11-06T13:25:26.17482827Z","level":"INFO","msg":"sender: started","stream_id":"zeu744p3"}
+{"time":"2025-11-06T14:52:46.803158953Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 10.148.0.20:33884->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2025-11-06T17:15:43.099741502Z","level":"INFO","msg":"stream: closing","id":"zeu744p3"}
+{"time":"2025-11-06T17:15:44.371201438Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-06T17:15:44.748290287Z","level":"INFO","msg":"handler: closed","stream_id":"zeu744p3"}
+{"time":"2025-11-06T17:15:44.748487673Z","level":"INFO","msg":"sender: closed","stream_id":"zeu744p3"}
+{"time":"2025-11-06T17:15:44.748507828Z","level":"INFO","msg":"stream: closed","id":"zeu744p3"}

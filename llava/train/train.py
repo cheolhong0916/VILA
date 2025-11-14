@@ -36,7 +36,7 @@ from llava.constants import IGNORE_INDEX
 from llava.data import make_supervised_data_module
 from llava.mm_utils import process_image
 from llava.model import LlavaLlamaConfig, LlavaLlamaModel, LlavaTopDownLlamaConfig, LlavaTopDownLlamaModel
-from llava.model.language_model.fp8linearqwen2 import Qwen2ForCausalLM  # We need this line to register AutoConfig
+# from llava.model.language_model.fp8linearqwen2 import Qwen2ForCausalLM  # We need this line to register AutoConfig
 from llava.model.language_model.qllava_qllama import QLlavaLlamaModel, quantize_args_to_model_class
 from llava.train.args import DataArguments, ModelArguments, TrainingArguments
 from llava.train.callbacks.autoresume_callback import AutoResumeCallback
@@ -824,7 +824,8 @@ def train():
     )
 
     # Add a training step_end callback to check whether to autosuspend.
-    callbacks = [AutoResumeCallback(), TimeoutTerminateCallback()]
+    # callbacks = [AutoResumeCallback(), TimeoutTerminateCallback()]
+    callbacks = [AutoResumeCallback()]
 
     if training_args.dpo:
         assert not model_args.ps3, "DPO is not supported for PS3"

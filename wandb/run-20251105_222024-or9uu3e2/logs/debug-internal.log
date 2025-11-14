@@ -1,0 +1,12 @@
+{"time":"2025-11-05T22:20:25.228264939Z","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-05T22:20:25.769409002Z","level":"INFO","msg":"stream: created new stream","id":"or9uu3e2"}
+{"time":"2025-11-05T22:20:25.769835041Z","level":"INFO","msg":"handler: started","stream_id":"or9uu3e2"}
+{"time":"2025-11-05T22:20:25.77013882Z","level":"INFO","msg":"stream: started","id":"or9uu3e2"}
+{"time":"2025-11-05T22:20:25.772749178Z","level":"INFO","msg":"writer: started","stream_id":"or9uu3e2"}
+{"time":"2025-11-05T22:20:25.773053424Z","level":"INFO","msg":"sender: started","stream_id":"or9uu3e2"}
+{"time":"2025-11-06T00:59:26.935994488Z","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/cheolhong0916-seoul-national-university/vila/or9uu3e2/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2025-11-06T02:11:18.070201458Z","level":"INFO","msg":"stream: closing","id":"or9uu3e2"}
+{"time":"2025-11-06T02:11:19.714676286Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-06T02:11:20.031841176Z","level":"INFO","msg":"handler: closed","stream_id":"or9uu3e2"}
+{"time":"2025-11-06T02:11:20.031976897Z","level":"INFO","msg":"sender: closed","stream_id":"or9uu3e2"}
+{"time":"2025-11-06T02:11:20.031986655Z","level":"INFO","msg":"stream: closed","id":"or9uu3e2"}

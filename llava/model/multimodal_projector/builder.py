@@ -31,7 +31,7 @@ def build_mm_projector(model_type_or_path: str, config: PretrainedConfig) -> Pre
     ## load from pretrained model
     if config.resume_path:
         assert os.path.exists(model_type_or_path), f"Resume mm projector path {model_type_or_path} does not exist!"
-        return MultimodalProjector.from_pretrained(model_type_or_path, config, torch_dtype=eval(config.model_dtype))
+        return MultimodalProjector.from_pretrained(model_type_or_path, config, torch_dtype=eval(config.model_dtype), ignore_mismatched_sizes=True)
     ## build from scratch
     else:
         print("WARNING: Building multimodal projector from scratch!")

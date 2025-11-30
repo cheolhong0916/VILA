@@ -22,15 +22,15 @@ NPROC_PER_NODE=4 # 4 GPUs per model
 DEEPSPEED_CONFIG=scripts/zero3.json
 
 # VILA base model to fine-tune
-BASE_MODEL_PATH="Efficient-Large-Model/NVILA-Lite-2B"
+BASE_MODEL_PATH="Efficient-Large-Model/NVILA-8B"
 # Example: BASE_MODEL_PATH="/path/to/shared/storage/nvila-8b-pretrain/model"
 
 # VILA training entrypoint
 ENTRY_FILE=llava/train/train_mem.py
 
 # --- Hyperparameters for A100 80GB ---
-PER_DEVICE_BATCH_SIZE=4
-GRADIENT_ACCUMULATION_STEPS=4
+PER_DEVICE_BATCH_SIZE=2
+GRADIENT_ACCUMULATION_STEPS=8
 LR=2e-5
 
 # --- Output Configuration ---
@@ -156,6 +156,12 @@ DATASET_LIST=(
     "DATA_SCALE_EXP_80K"
     "DATA_SCALE_EXP_400K"
     "DATA_SCALE_EXP_800K"
+    "SINGLE_PRISM_80K"
+    "SINGLE_REFSPATIAL_80K"
+    "SINGLE_ROBOSPATIAL_80K"
+    "SINGLE_SPATIAL457_23K"
+    "SINGLE_SAT_80K"
+    "SINGLE_SPAR7M_80K"
 )
 
 

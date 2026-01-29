@@ -109,7 +109,6 @@ def main() -> None:
     parser.add_argument("--json-mode", action="store_true")
     parser.add_argument("--json-schema", type=str, default=None)
     args = parser.parse_args()
-    print("=====================")
     # Convert json mode to response format
     if not args.json_mode:
         response_format = None

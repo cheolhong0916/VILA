@@ -830,10 +830,14 @@ class LlavaMetaForCausalLM(ABC):
         **generation_kwargs,
     ):
         inputs_embeds, _, attention_mask = self._embed(input_ids, media, media_config, None, attention_mask)
-        breakpoint()
-        output = self.llm.generate(inputs_embeds=inputs_embeds, attention_mask=attention_mask, **generation_kwargs, output_attentions=True)
-        print(output)
-        return output
+        return self.llm.generate(inputs_embeds=inputs_embeds, attention_mask=attention_mask, **generation_kwargs)
+        
+                
+        # inputs_embeds, _, attention_mask = self._embed(input_ids, media, media_config, None, attention_mask)
+        # breakpoint()
+        # output = self.llm.generate(inputs_embeds=inputs_embeds, attention_mask=attention_mask, **generation_kwargs, output_attentions=True)
+        # print(output)
+        # return output
     
     @torch.inference_mode()
     def generate_content(
